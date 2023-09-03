@@ -1,3 +1,3 @@
 Footnotes Go Here
 
-****NOTE: This page is meant to provide the most accurate information about all the things required by the team members to contribute to the project, however, it does not mean that this is the limit, you are allowed to explore things beyond provided resources, be in charge of your learning and never hesitate to reach out to your seniors and/or team members if you are stuck somewhere or need some clarification regarding the project and the unit. ****
+**NOTE:** This page is meant to provide the most accurate information about all the things required by the team members to contribute to the project, however, it does not mean that this is the limit, you are allowed to explore things beyond provided resources, be in charge of your learning and never hesitate to reach out to your seniors and/or team members if you are stuck somewhere or need some clarification regarding the project and the unit. 
